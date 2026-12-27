@@ -1,0 +1,75 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>day.preneur | Day Kang</title>
+<meta name="description" content="Day Kang, entrepreneurship researcher and practitioner. I study entrepreneurship, and make it learnable.">
+<meta property="og:title" content="day.preneur | Day Kang">
+<meta property="og:description" content="I study entrepreneurship and make it learnable.">
+<meta property="og:image" content="../assets/day.jpg">
+<link rel="alternate" hreflang="ko" href="../index.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../home.css">
+<style>body{word-break:normal}.hero .lede{max-width:34em}</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <a class="brand" href="index.html">day.preneur</a>
+  <nav><a href="notes/index.html">Notes</a><a href="cv.html">CV</a><a href="#contact">Contact</a><a class="lang" href="../index.html" lang="ko">KO</a></nav>
+</div></div>
+
+<header class="wrap hero">
+  <div class="text">
+    <div class="kicker">Day Kang · Ph.D. Student in Entrepreneurship, Kookmin University</div>
+    <h1>I study entrepreneurship,<br>and make it learnable.</h1>
+    <p class="lede">I'm an entrepreneurship researcher and practitioner based in Seoul. I worked as a researcher at the AER Knowledge Lab of the Asan Nanum Foundation, ran a global coach development program across Korea, Japan, India, and Indonesia at UD Impact (formerly Underdogs), and managed IR days and investor matching at AI Angel Club.</p>
+  </div>
+  <div class="photo"><img src="../assets/day.jpg" alt="Portrait of Day Kang"></div>
+</header>
+
+<div class="creds"><div class="wrap">
+  <span>Ph.D. student, Kookmin University</span><span><a href="https://asan-aer.org/knowledge/aer-lab/" target="_blank" rel="noopener">AER Knowledge Lab, Asan Nanum Foundation</a></span><span>UD Impact (formerly Underdogs)</span><span>AI Angel Club</span><span>Best Paper Presentation Award, KSBV 2025</span>
+</div></div>
+
+
+
+<section class="path"><div class="wrap">
+  <h2>Selected experience</h2>
+  <ol>
+    <li><span>2024 – present</span>Ph.D. student in Business Administration (Entrepreneurship), Kookmin University</li>
+    <li><span>2025 – 2026</span>Manager, UD Impact (formerly Underdogs)</li>
+    <li><span>2025</span>Best Paper Presentation Award, Korean Society of Business Venturing Spring Conference</li>
+    <li><span>2023 – 2025</span>Manager, AI Angel Club</li>
+    <li><span>2022 – 2025</span>Researcher, <a href="https://asan-aer.org/knowledge/aer-lab/" target="_blank" rel="noopener">AER Knowledge Lab, Asan Nanum Foundation</a></li>
+    <li><span>2022 – 2024</span>Entrepreneurship Coach, Hero School (Awesome School)</li>
+    <li><span>2022 – 2024</span>Master's in Entrepreneurship, Graduate School of Global Startup &amp; Venture, Kookmin University</li>
+    <li><span>2017 – 2021</span>Math Instructor and College Essay Coach</li>
+  </ol>
+  <a href="cv.html">Full CV</a>
+</div></section>
+
+<section class="notes-teaser"><div class="wrap">
+  <h2>Notes</h2>
+  
+  {% assign ns = site.en_notes | sort: "order" | reverse %}{% for n in ns limit: 4 %}
+  <a class="note-link" href="{{ n.url }}.html">
+    <p class="small">{{ n.date_label }} · {{ n.series }}{% if n.label != blank %} {{ n.label }}{% endif %}</p>
+    <h3>{{ n.title | escape }}</h3>
+  </a>{% endfor %}
+  <p style="margin-top:16px"><a href="notes/index.html">All notes</a></p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p><a href="mailto:dyway0311@gmail.com">dyway0311@gmail.com</a><br><a href="https://www.instagram.com/day.preneur/" target="_blank" rel="noopener">Instagram @day.preneur</a><br><a href="https://www.linkedin.com/in/dayoung-kang-b705a5235/" target="_blank" rel="noopener">LinkedIn</a></p>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 day.preneur · Day Kang</span><span><a href="notes/index.html">Notes</a> · <a href="cv.html">CV</a> · <a href="../index.html" lang="ko">한국어</a></span></div></footer>
+</body>
+</html>
