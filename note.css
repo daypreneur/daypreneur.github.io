@@ -49,6 +49,6 @@ article .ref p{font-size:14.5px;line-height:1.8;margin:0}
 .dims b{font-weight:600}
 .dims div.add b{color:var(--lilac-deep)}
 /* plain markdown lists, quotes and images written in the editor */
-article ul:not([class]),article ol:not([class]){font-size:17px;line-height:1.9;padding-left:1.3em;margin:0 0 16px}
-article blockquote{margin:24px 0;padding:2px 0 2px 18px;border-left:3px solid var(--lilac-deep);color:var(--ink-soft)}
-article img{margin:24px 0}
+article > ul,article > ol{font-size:17px;line-height:1.9;padding-left:1.3em;margin:0 0 16px}
+article > blockquote{margin:24px 0;padding:2px 0 2px 18px;border-left:3px solid var(--lilac-deep);color:var(--ink-soft)}
+article > p > img{margin:24px 0}
