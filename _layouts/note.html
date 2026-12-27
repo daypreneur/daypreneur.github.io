@@ -1,0 +1,37 @@
+<!doctype html>
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- if en -%}{%- assign twin = site.notes | where: "slug", page.slug | first -%}{%- else -%}{%- assign twin = site.en_notes | where: "slug", page.slug | first -%}{%- endif %}
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} | day.preneur Notes</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/note.css">
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <a class="brand" href="../index.html">day.preneur</a>
+  <nav><a href="index.html" aria-current="page">Notes</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a>{% if en %}<a class="lang" href="{% if twin %}{{ twin.url }}.html{% else %}/notes/index.html{% endif %}" lang="ko">KO</a>{% else %}<a class="lang" href="{% if twin %}{{ twin.url }}.html{% else %}/en/notes/index.html{% endif %}" lang="en">EN</a>{% endif %}</nav>
+</div></div>
+
+<main class="wrap narrow">
+<article>
+  <div class="meta">{{ page.date_label }} · {{ page.series }}{% if page.label != blank %} {{ page.label }}{% endif %}</div>
+  <h1>{{ page.title | escape }}</h1>
+
+{{ content }}
+{% if page.references != blank %}
+  <div class="ref">
+    <div><b>{% if en %}References{% else %}참고문헌{% endif %}</b></div>
+{{ page.references | markdownify }}
+  </div>
+{% endif %}
+</article>
+</main>
+
+<footer><div class="wrap"><span>© 2026 day.preneur · {% if en %}Day Kang{% else %}강다영 Day{% endif %}</span><span><a href="index.html">All notes</a></span></div></footer>
+</body>
+</html>
