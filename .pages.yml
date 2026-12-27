@@ -1,0 +1,62 @@
+media:
+  - name: media
+    label: 이미지
+    input: assets/notes
+    output: /assets/notes
+content:
+  - name: notes
+    label: 노트 (한국어)
+    type: collection
+    path: _notes
+    filename: '{pagename}.md'
+    view:
+      fields: [title, label, published]
+      primary: title
+      sort: [order, title]
+      default: { sort: order, order: desc }
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: published, label: 공개 (끄면 초안), type: boolean, default: false }
+      - { name: series, label: 시리즈, type: string, default: 창업학 리딩노트 }
+      - { name: label, label: 번호 (예: No.04), type: string }
+      - { name: order, label: 목록 순서 (클수록 위), type: number }
+      - { name: date_label, label: 날짜 표시, type: string, default: '2026.12' }
+      - { name: sources, label: 목록에 보일 출처 (예: Gartner (1988)), type: string }
+      - { name: pagename, label: 주소 (영문, 한·영 같게. 예: 004-should-we-look-at-people), type: string, required: true }
+      - name: references
+        label: 참고문헌
+        type: rich-text
+        options: { media: false }
+      - name: body
+        label: 본문
+        type: rich-text
+        options:
+          media: media
+  - name: en_notes
+    label: Notes (English)
+    type: collection
+    path: _en_notes
+    filename: '{pagename}.md'
+    view:
+      fields: [title, label, published]
+      primary: title
+      sort: [order, title]
+      default: { sort: order, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: published, label: Published (off = draft), type: boolean, default: false }
+      - { name: series, label: Series, type: string, default: Reading Note }
+      - { name: label, label: Number (e.g. No.04), type: string }
+      - { name: order, label: List order (higher = first), type: number }
+      - { name: date_label, label: Date label, type: string, default: 'Dec 2026' }
+      - { name: sources, label: Source shown in lists, type: string }
+      - { name: pagename, label: Address (same as Korean file), type: string, required: true }
+      - name: references
+        label: References
+        type: rich-text
+        options: { media: false }
+      - name: body
+        label: Body
+        type: rich-text
+        options:
+          media: media

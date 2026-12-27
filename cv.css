@@ -1,0 +1,8 @@
+.head{padding:56px 0 24px}
+.block{margin:0 0 48px}
+.block h2{font-size:20px;margin:0 0 6px}
+.row{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:14px 0;border-top:1px solid var(--rule);font-size:15.5px}
+.row .d{font-size:14px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.row b{font-weight:600}
+.row ul{margin:6px 0 0;padding-left:18px;color:var(--ink-soft);font-size:14.5px}
+@media (max-width:640px){.row{grid-template-columns:1fr;gap:0}}

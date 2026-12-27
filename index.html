@@ -1,0 +1,74 @@
+---
+---
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>day.preneur | 강다영 Day</title>
+<meta name="description" content="창업학 연구자이자 실무자 강다영(Day). 창업을 연구하고, 배울 수 있게 만듭니다.">
+<meta property="og:title" content="day.preneur | 강다영 Day">
+<meta property="og:description" content="창업을 연구하고, 배울 수 있게 만듭니다.">
+<meta property="og:image" content="assets/day.jpg">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <a class="brand" href="index.html">day.preneur</a>
+  <nav><a href="notes/index.html">Notes</a><a href="cv.html">CV</a><a href="#contact">Contact</a><a class="lang" href="en/index.html" lang="en">EN</a></nav>
+</div></div>
+
+<header class="wrap hero">
+  <div class="text">
+    <div class="kicker">강다영 Day · 창업학 박사과정, 국민대학교</div>
+    <h1>창업을 연구하고,<br>배울 수 있게 만듭니다.</h1>
+    <p class="lede">창업학 연구자이자 실무자입니다. 아산나눔재단 AER지식연구소에서 연구원으로 근무했고, 유디임팩트(구 언더독스)에서 한국·일본·인도·인도네시아 글로벌 코치 육성 사업을 운영했으며, AI엔젤클럽에서 IR데이와 투자 연결 실무를 맡았습니다.</p>
+  </div>
+  <div class="photo"><img src="assets/day.jpg" alt="강다영(Day) 프로필 사진"></div>
+</header>
+
+<div class="creds"><div class="wrap">
+  <span>국민대학교 창업학 박사과정</span><span><a href="https://asan-aer.org/knowledge/aer-lab/" target="_blank" rel="noopener">아산나눔재단 AER지식연구소</a></span><span>유디임팩트(구 언더독스)</span><span>AI엔젤클럽</span><span>한국벤처창업학회 우수발표논문상 2025</span>
+</div></div>
+
+
+
+<section class="path"><div class="wrap">
+  <h2>주요 이력</h2>
+  <ol>
+    <li><span>2024 – 현재</span>국민대학교 일반대학원 경영학과 창업학 박사과정</li>
+    <li><span>2025 – 2026</span>유디임팩트(구 언더독스) 매니저</li>
+    <li><span>2025</span>한국벤처창업학회 춘계통합학술대회 우수발표논문상</li>
+    <li><span>2023 – 2025</span>AI엔젤클럽 매니저</li>
+    <li><span>2022 – 2025</span><a href="https://asan-aer.org/knowledge/aer-lab/" target="_blank" rel="noopener">아산나눔재단 AER지식연구소</a> 연구원</li>
+    <li><span>2022 – 2024</span>어썸스쿨 히어로스쿨 기업가정신 코치</li>
+    <li><span>2022 – 2024</span>국민대학교 글로벌창업벤처대학원 창업학 석사</li>
+    <li><span>2017 – 2021</span>1%학원 수학 강사, 자기소개서 코치</li>
+  </ol>
+  <a href="cv.html">전체 이력 보기</a>
+</div></section>
+
+<section class="notes-teaser"><div class="wrap">
+  <h2>Notes</h2>
+  
+  {% assign ns = site.notes | sort: "order" | reverse %}{% for n in ns limit: 4 %}
+  <a class="note-link" href="{{ n.url }}.html">
+    <p class="small">{{ n.date_label }} · {{ n.series }}{% if n.label != blank %} {{ n.label }}{% endif %}</p>
+    <h3>{{ n.title | escape }}</h3>
+  </a>{% endfor %}
+  <p style="margin-top:16px"><a href="notes/index.html">Notes 전체 보기</a></p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p><a href="mailto:dyway0311@gmail.com">dyway0311@gmail.com</a><br><a href="https://www.instagram.com/day.preneur/" target="_blank" rel="noopener">Instagram @day.preneur</a><br><a href="https://www.linkedin.com/in/dayoung-kang-b705a5235/" target="_blank" rel="noopener">LinkedIn</a></p>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 day.preneur · 강다영 Day</span><span><a href="notes/index.html">Notes</a> · <a href="cv.html">CV</a> · <a href="en/index.html" lang="en">English</a></span></div></footer>
+</body>
+</html>

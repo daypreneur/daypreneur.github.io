@@ -1,0 +1,54 @@
+article{padding:56px 0 64px}
+article .meta{font-size:14px;color:var(--ink-soft);margin-bottom:10px}
+article h1{margin-bottom:36px}
+article p{font-size:17px;line-height:1.9}
+article h2{font-size:21px;margin:40px 0 14px}
+html[lang=en] body{word-break:normal}
+html[lang=en] article p{line-height:1.85}
+.fig{margin:28px 0;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.bars{display:grid;gap:10px}
+.bars div{display:grid;grid-template-columns:120px 1fr 44px;gap:12px;align-items:center;font-size:14.5px}
+html[lang=en] .bars div{grid-template-columns:170px 1fr 44px}
+.bars i{display:block;height:12px;background:var(--lilac-deep)}
+.bars div:first-child i{background:var(--ink)}
+.bars b{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.ref{font-size:14.5px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:20px;margin-top:40px}
+article .ref p{font-size:14.5px;line-height:1.8;margin:0}
+.rank{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.rank h3{font-size:14px;font-weight:600;color:var(--ink-soft);margin:0 0 6px;font-family:inherit}
+.rank ul{list-style:none;margin:0;padding:0}
+.rank li{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;padding:7px 0;border-top:1px solid var(--rule)}
+.rank li b{font-variant-numeric:tabular-nums;font-weight:600}
+@media (max-width:600px){.rank{grid-template-columns:1fr;gap:18px}}
+.six{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;list-style:none;margin:0;padding:0}
+.six li{text-align:center;padding:12px 0;border-top:2px solid var(--ink);background:rgba(0,0,0,.03);font-family:'Gowun Batang',serif;font-weight:700;font-size:17px}
+.six li:nth-child(n+4){border-top-color:var(--lilac-deep)}
+.defs div{display:grid;grid-template-columns:130px 1fr;gap:14px;font-size:14.5px;padding:8px 0;border-top:1px solid var(--rule)}
+.defs b{font-weight:600}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.four h3{font-size:15px;margin:0 0 6px;font-family:'Gowun Batang',serif}
+.four h3 small{font-family:inherit;color:var(--lilac-deep);font-weight:600;margin-left:6px;font-size:12.5px}
+.four ul{list-style:none;margin:0;padding:0}
+.four li{font-size:13.5px;padding:6px 0;border-top:1px solid var(--rule)}
+@media (max-width:600px){.four{grid-template-columns:1fr 1fr}.defs div{grid-template-columns:96px 1fr}}
+.delphi .row{display:grid;grid-template-columns:96px 1fr 52px;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--rule)}
+.delphi .row:first-child{border-top:0}
+.delphi .lab{font-size:14px;font-weight:600}
+.delphi .lab small{display:block;font-weight:400;color:var(--ink-soft);font-size:12.5px;margin-top:2px}
+.delphi .dbar{position:relative;height:14px}
+.delphi .dbar i{position:absolute;left:0;top:0;bottom:0;background:var(--lilac-deep)}
+.delphi .row:first-child .dbar i{background:var(--rule)}
+.delphi .row:nth-child(4) .dbar i{background:var(--ink)}
+.delphi .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;font-size:14.5px}
+.delphi .desc{grid-column:2 / 4;font-size:13.5px;color:var(--ink-soft);line-height:1.6;margin-top:-4px}
+.list13{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 18px;font-size:14.5px;list-style:none;margin:0;padding:0}
+.list13 li{padding:6px 0;border-top:1px solid var(--rule)}
+@media (max-width:600px){.list13{grid-template-columns:1fr 1fr}}
+.dims{display:grid;gap:0}
+.dims div{display:grid;grid-template-columns:130px 1fr;gap:14px;font-size:14.5px;padding:8px 0;border-top:1px solid var(--rule)}
+.dims b{font-weight:600}
+.dims div.add b{color:var(--lilac-deep)}
+/* plain markdown lists, quotes and images written in the editor */
+article ul:not([class]),article ol:not([class]){font-size:17px;line-height:1.9;padding-left:1.3em;margin:0 0 16px}
+article blockquote{margin:24px 0;padding:2px 0 2px 18px;border-left:3px solid var(--lilac-deep);color:var(--ink-soft)}
+article img{margin:24px 0}

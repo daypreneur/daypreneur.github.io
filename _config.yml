@@ -1,0 +1,21 @@
+title: day.preneur
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols: {hellip: "...", mdash: "---", ndash: "--", laquo: "<<", raquo: ">>", laquo_space: "<< ", raquo_space: " >>"}
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name
+  en_notes:
+    output: true
+    permalink: /en/notes/:name
+defaults:
+  - scope: { path: "", type: notes }
+    values: { layout: note, lang: ko }
+  - scope: { path: "", type: en_notes }
+    values: { layout: note, lang: en }
+exclude: [README.md]
