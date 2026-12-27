@@ -1,0 +1,45 @@
+---
+---
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes | day.preneur</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+.head{padding:56px 0 36px}
+.list{list-style:none;margin:0 0 80px;padding:0;border-top:1px solid var(--rule)}
+.list li{border-bottom:1px solid var(--rule)}
+.list a{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:20px 0;text-decoration:none;color:var(--ink)}
+.list a:hover h3{text-decoration:underline}
+.list .d{font-size:14px;color:var(--ink-soft);padding-top:3px;font-variant-numeric:tabular-nums}
+.list h3{margin:0 0 2px}
+.list p{margin:0;font-size:15px;color:var(--ink-soft)}
+@media (max-width:600px){.list a{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <a class="brand" href="../index.html">day.preneur</a>
+  <nav><a href="index.html" aria-current="page">Notes</a><a href="../cv.html">CV</a><a href="../index.html#contact">Contact</a><a class="lang" href="../en/notes/index.html" lang="en">EN</a></nav>
+</div></div>
+
+<main class="wrap narrow">
+  <div class="head">
+    <h1 style="margin-bottom:12px">Notes</h1>
+    
+  </div>
+  <ul class="list">{% assign ns = site.notes | sort: "order" | reverse %}{% for n in ns %}
+    <li><a href="{{ n.url }}.html">
+      <span class="d">{{ n.date_label }}</span>
+      <div><h3>{{ n.title | escape }}</h3><p>{{ n.series }}{% if n.label != blank %} {{ n.label }}{% endif %}{% if n.sources != blank %} · {{ n.sources | escape }}{% endif %}</p></div>
+    </a></li>{% endfor %}
+  </ul>
+</main>
+
+<footer><div class="wrap"><span>© 2026 day.preneur · 강다영 Day</span><span><a href="../index.html">Home</a></span></div></footer>
+</body>
+</html>
