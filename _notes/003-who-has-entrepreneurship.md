@@ -5,7 +5,7 @@ label: "No.03"
 order: 3
 date_label: "2026.12"
 sources: "Morris 외 (2013), Lumpkin & Dess (1996)"
-published: true
+published: false
 pagename: "003-who-has-entrepreneurship"
 references: |-
   Lumpkin, G. T., & Dess, G. G. (1996). Clarifying the entrepreneurial orientation construct and linking it to performance. *Academy of Management Review*, 21(1), 135-172. [https://doi.org/10.5465/amr.1996.9602161568](https://doi.org/10.5465/amr.1996.9602161568)

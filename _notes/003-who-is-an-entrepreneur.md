@@ -5,7 +5,7 @@ label: "No.03"
 order: 3
 date_label: "2026.12"
 sources: "Gartner (1988)"
-published: false
+published: true
 pagename: "003-who-is-an-entrepreneur"
 references: |-
   Gartner, W. B. (1988). "Who is an entrepreneur?" is the wrong question. *American Journal of Small Business*, 12(4), 11-32. [https://doi.org/10.1177/104225878801200401](https://doi.org/10.1177/104225878801200401)
