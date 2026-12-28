@@ -5,7 +5,7 @@ label: "①"
 order: 6
 date_label: "Dec 2026"
 sources: "Entrepreneurship journals"
-published: false
+published: true
 pagename: "006-where-entrepreneurship-papers-are-published"
 references: |-
   Academy of Management Entrepreneurship Division. (2023). A history of the Entrepreneurship Division.
