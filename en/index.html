@@ -55,11 +55,16 @@
 <section class="notes-teaser"><div class="wrap">
   <h2>Notes</h2>
   
-  {% assign ns = site.en_notes | sort: "order" | reverse %}{% for n in ns limit: 4 %}
+  {% assign all = site.en_notes | sort: "order" | reverse %}{% assign rd = all | where_exp: "n", "n.series != 'Research Note'" %}{% assign rn = all | where: "series", "Research Note" %}{% for n in rd limit: 4 %}
   <a class="note-link" href="{{ n.url }}.html">
     <p class="small">{{ n.date_label }} · {{ n.series }}{% if n.label != blank %} {{ n.label }}{% endif %}</p>
     <h3>{{ n.title | escape }}</h3>
   </a>{% endfor %}
+  {% if rn.size > 0 %}<h3 style="margin:36px 0 10px;font-size:18px">Research Notes</h3>{% for n in rn limit: 3 %}
+  <a class="note-link" href="{{ n.url }}.html">
+    <p class="small">{{ n.date_label }} · {{ n.series }}{% if n.label != blank %} {{ n.label }}{% endif %}</p>
+    <h3>{{ n.title | escape }}</h3>
+  </a>{% endfor %}{% endif %}
   <p style="margin-top:16px"><a href="notes/index.html">All notes</a></p>
 </div></section>
 
