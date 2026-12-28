@@ -13,7 +13,8 @@
 <style>
 body{word-break:normal}
 .head{padding:56px 0 36px}
-.list{list-style:none;margin:0 0 80px;padding:0;border-top:1px solid var(--rule)}
+.sec{font-size:22px;margin:0 0 14px}
+.list{list-style:none;margin:0 0 64px;padding:0;border-top:1px solid var(--rule)}
 .list li{border-bottom:1px solid var(--rule)}
 .list a{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:20px 0;text-decoration:none;color:var(--ink)}
 .list a:hover h3{text-decoration:underline}
@@ -34,12 +35,21 @@ body{word-break:normal}
     <h1 style="margin-bottom:12px">Notes</h1>
     
   </div>
-  <ul class="list">{% assign ns = site.en_notes | sort: "order" | reverse %}{% for n in ns %}
+  {% assign all = site.en_notes | sort: "order" | reverse %}{% assign rd = all | where_exp: "n", "n.series != 'Research Note'" %}{% assign rn = all | where: "series", "Research Note" %}
+  <h2 class="sec">Reading Notes</h2>
+  <ul class="list">{% for n in rd %}
     <li><a href="{{ n.url }}.html">
       <span class="d">{{ n.date_label }}</span>
       <div><h3>{{ n.title | escape }}</h3><p>{{ n.series }}{% if n.label != blank %} {{ n.label }}{% endif %}{% if n.sources != blank %} · {{ n.sources | escape }}{% endif %}</p></div>
     </a></li>{% endfor %}
   </ul>
+  {% if rn.size > 0 %}<h2 class="sec">Research Notes</h2>
+  <ul class="list">{% for n in rn %}
+    <li><a href="{{ n.url }}.html">
+      <span class="d">{{ n.date_label }}</span>
+      <div><h3>{{ n.title | escape }}</h3><p>{{ n.series }}{% if n.label != blank %} {{ n.label }}{% endif %}{% if n.sources != blank %} · {{ n.sources | escape }}{% endif %}</p></div>
+    </a></li>{% endfor %}
+  </ul>{% endif %}
 </main>
 
 <footer><div class="wrap"><span>© 2026 day.preneur · Day Kang</span><span><a href="../index.html">Home</a></span></div></footer>
